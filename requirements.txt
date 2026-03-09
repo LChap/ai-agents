@@ -1,0 +1,6 @@
+anthropic
+groq
+python-dotenv
+tavily-python
+requests
+beautifulsoup4
